@@ -68,7 +68,8 @@ class ImageUploadController extends Controller
             $imageName = $imageup->image;
         }
 
-        ImageUploadSystem::create([
+        
+        $imageup->update([
             'product_name' => $request->image_name,
             'image' => $imageName
         ]);
